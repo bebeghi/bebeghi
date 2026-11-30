@@ -1,6 +1,6 @@
-# Aspiring Cloud Engineer
+#서혜연 · Hyeyeon Suh
 
-컴퓨터공학 전공 · KT Cloud Cloud-Native Bootcamp 참여
+- 부산외국어대학교 컴퓨터 공학과 (2023.3 ~ 2027.02 졸업예정) 
 
 애플리케이션 개발 경험을 바탕으로 클라우드 인프라 구축과 서비스 운영으로 역량을 넓히고 있습니다.
 
@@ -10,7 +10,9 @@
 
 - **희망 직무**: Cloud Engineer
 - **관심 분야**: Cloud Infrastructure · DevOps · SRE · Observability
-- 팀 프로젝트에서 Kubernetes 운영 환경, 관측성 구성, Terraform 기반 AWS 인프라를 담당했습니다.
+- 팀 프로젝트에서 Kubernetes 운영 환경, 관측성 시스템 구성, Terraform 기반 AWS 인프라 구축을 담당했습니다.
+- [BaroFit](https://github.com/Barofit-team) 프로젝트에서 프론트엔드 개발 및 백엔드 버그 수정에도 참여하며 서비스 전반의 개발 흐름을 경험했습니다.
+- 애플리케이션 개발 경험을 바탕으로 서비스의 개발부터 배포, 운영까지 이해하는 클라우드 엔지니어를 목표로 하고 있습니다.
 
 <br>
 
@@ -36,7 +38,6 @@
 ![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
 
 **Environment & Tools**<br>
-![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
@@ -50,7 +51,7 @@
 
 ## Projects
 
-### Groovy
+### Groovy (2026.07 ~. 2026.09)
 **팀 프로젝트** · 담당: Cloud Infrastructure, Observability, Performance Testing
 
 - Kubernetes 기반 마이크로서비스 운영 환경 구성
@@ -62,26 +63,38 @@
 
 > 소스 코드는 팀 Organization에서 비공개로 관리하고 있습니다.
 
-### BaroFit
-**팀 프로젝트 (진행 중)** · 담당: AWS Infrastructure, DevOps
+### BaroFit (2026.09 ~ 진행 중)
 
-AI 기반 운동 자세 분석·코칭 모바일 애플리케이션의 AWS 인프라를 담당하고 있습니다.
+**팀 프로젝트** · 담당: AWS Infrastructure, DevOps, Frontend Development
 
-**작성 완료**
+AI 기반 운동 자세 분석·코칭 모바일 애플리케이션으로, AWS 인프라 구축 및 서비스 배포 환경 구성을 주로 담당하고 있습니다. 프론트엔드 개발과 백엔드 오류 수정에도 참여하고 있습니다.
+
+**주요 구현 및 완료 사항**
+
 - Terraform으로 VPC, Public/Private Subnet, NAT Gateway, Routing 구성
 - S3 기반 Terraform Remote State 구성
 - Amazon EKS 클러스터 및 Managed Node Group 구성
 - Amazon ECR 컨테이너 이미지 저장소 구성
 - EKS Add-on 및 Pod Identity 기반 IAM 권한 구성
+- React Native 기반 프론트엔드 기능 개발
+- MediaPipe 자세 분석 모듈 통합 및 iOS 실기기 동작 검증
 
 **진행 중**
+
 - Kubernetes 접근 권한 관리
 - 클라우드 네이티브 서비스 배포 환경 구성
+- 백엔드 일부 기능의 오류 분석 및 버그 수정
+
+**관련 링크**: [BaroFit Organization](https://github.com/Barofit-team)
 
 > 소스 코드는 팀 Organization에서 비공개로 관리하고 있습니다.
+### [CareerFit](https://github.com/bebeghi/careerfit) (2026.10 ~ 진행 중)
 
-### [CareerFit](https://github.com/bebeghi/careerfit)
 **개인 졸업작품** · 취업 지원 및 면접 준비 관리 웹 서비스
+
+서비스 기획부터 프론트엔드, 백엔드 개발 및 컨테이너 실행 환경 구성까지 직접 진행하고 있습니다.
+
+**주요 구현 및 완료 사항**
 
 - React, TypeScript, Node.js(Express), SQLite로 개발
 - Docker Compose 기반 컨테이너 실행 환경 구성 (Nginx Reverse Proxy + API 서버)
@@ -89,8 +102,10 @@ AI 기반 운동 자세 분석·코칭 모바일 애플리케이션의 AWS 인�
 - Docker Named Volume으로 SQLite 데이터 영속성 관리
 - API 테스트 및 실행 환경 검증
 
-### [Fitness Training System](https://github.com/bebeghi/fitness-training-system)
-**이전 프로젝트** · Python, OpenCV, MediaPipe, Pygame
+**향후 확장 계획**
 
-- 웹캠 영상에서 관절 좌표를 추출해 스쿼트 자세를 판정하는 프로그램
-- 무릎 각도, 상체 기울기, 고관절 위치를 개인별 기준값과 비교해 잘못된 자세 경고
+- 사용자 인증 및 접근 권한 관리 기능 구현
+- AWS 기반 서비스 배포 및 운영 환경 구축
+- GitHub Actions 기반 CI/CD 파이프라인 구성
+- 서비스 모니터링 및 로그 수집 환경 구축
+- 부하 테스트를 통한 서비스 성능 검증 및 개선
